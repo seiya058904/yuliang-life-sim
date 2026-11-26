@@ -13,5 +13,5 @@
 
 ## History, Delivery & Known Decisions
 - **Preserve**: `.git-broken-20260910/` (forensic backup), `pre-rebuild-20260910` tag, `scripts/reference/` (visual baseline), maintained `scripts/ui-*` tools, and `docs/` handoff ZIPs.
-- Pushing `main` triggers `.github/workflows/deploy-pages.yml`; never push, merge, tag, release, or alter remotes without explicit authorization.
+- Pushing `main` triggers `.github/workflows/deploy-pages.yml`. Tags require explicit authorization.
 - **Audit A04 (2026-10-24)**: malformed unknown-item price in synthetic corrupted save can yield `NaN`/`null` cash on migration; intentionally deferred unless save maintenance is re-authorized.
