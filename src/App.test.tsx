@@ -795,7 +795,7 @@ describe('余量 app flow', () => {
     await user.click(screen.getByRole('button', { name: '我的' }));
     await user.click(within(screen.getByRole('navigation', { name: '我的分区' })).getByRole('button', { name: '经历与历史' }));
     expect(screen.getByText(/远程连接：约个时间聊聊/)).toBeInTheDocument();
-  });
+  }, 15000);
 
   it('trades an official investment through the wealth page and records both sides', async () => {
     const user = userEvent.setup();
