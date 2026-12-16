@@ -1,10 +1,10 @@
-<h1 align="center">🕹️ YULIANG · LIFE SIM</h1>
-
 <p align="center">
   <a href="https://seiya058904.github.io/yuliang-life-sim/">
-    <img src="docs/media/readme-cover.svg" width="100%" alt="Original monochrome pixel-console illustration for Yuliang Life Sim, showing a weekly planner and simple console controls." />
+    <img src="docs/media/readme-cover.svg" width="100%" alt="Yuliang Life Sim — A monochrome calendar and a pixel pointer choosing how to spend the week." />
   </a>
 </p>
+
+<h1 align="center">🕹️ YULIANG · LIFE SIM</h1>
 
 <p align="center">
   <strong>Plan a week. Live with the consequences.</strong>
